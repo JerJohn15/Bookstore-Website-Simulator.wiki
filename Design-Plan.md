@@ -2,13 +2,13 @@
 
 This wiki explains, in detail, how I designed this project. 
 
-#Plan of Action
+###Plan of Action
  The idea is to have the user login and after a successful login have a menu appear on the console, where the user can enter in commands to access features desirable to them. The following sections describes how this would work in more detail.
 
-#Identifying Customer Needs
+###Identifying Customer Needs
  Customers want a service that is convenient to them, so there needs to be a feature for searching a product and getting a result as well as an option for checking out an item. Since there exists a feature for checking out a user’s potentially purchased items, there should be a login and registration feature, as well as a database to store all accounts created on the site. Finally, menus need to be presented to the user so they can easily read options they might want to access, and interact with those options in the interface.
 
-#Identifying Target Specifications
+###Identifying Target Specifications
 
 Below is a short description of what the program does when it is run:
 
@@ -25,7 +25,7 @@ In the following section, I will elaborate more on these points.
 
 #Selecting and Implementing Design Concepts
 
-###Project Structure
+####Project Structure
 
 Below is an outline of the files created in this project.
 
@@ -45,7 +45,7 @@ lib/
 Checkout_Menu.txt//contains the menu with the checkout options
 Home_Menu.txt//contains the menu for the homepage with its options
 ```
-###Menus
+####Menus
 
 I have two menus: Home_Menu and Check_Out as text files that, when loaded, will show the user the different options they will be presented throughout the program. Home_Menu, is the main menu that will show the user options they can select to search for an item, change a user’s balance in their account, view their account balance, go to the checkout menu, or end the program, and Check_Out is the sub-menu of the main menu that lists options the user can call to access features within the checkout cart.  Below is a screen shot of the txt files:
 
@@ -65,12 +65,12 @@ There are other menus that will display throughout the program that do not get l
 
 To make the interface more user-friendly, I’ve included in most of my prompts ways for the user to return to both the main and check out menus, by entering the character, b, to go back to a previous section. This was incorporated so that users didn’t get frustrated if they, say found a book they were looking for but did not want to add it to their cart. (The next image below shows an example of this.) I also allow the user to make unlimited attempts (see do-while loops through the Menu class) to retry their inputs if they happen to enter in, perhaps, a book that doesn’t exist (more on that in the next section).
 
-###Databases:
+####Databases:
 
 I’ve created my bookstore database using MySQL, and I’m accessing it using JDBC in java. I’m also using an external library, C3PO to perform a technique known as data pooling, which is used to set up a connection to a database and retrieve that same connection whenever you need it without having to reestablish a new connection each time you want to access the database, the latter process being extremely slow (see class DataSource and DB for DB configuration and data pooling implementation).
 
 
-###ER Diagram
+####ER Diagram
 
   The below diagram shows an ER Diagram for the tables: *account*, *item_record* and *check_out*. My *item_record* table stores all of the books that the bookstore has for the user to search on its website, the *check_out* table has all of the books that a user might purchase from the website, and the account stores a user’s login credentials, as well as their payment used for purchasing books. I created the primary key, username, because in the account table each person has a distinct username that identifies them. In the *item_record* table, book_title is the primary key because I do not want to store multiple books titles in the item_record table itself, however, the user still has the ability to add multiple books to their checkout cart (which is the reason why I’ve created book_title as a foreign key in check_out). Although realistically, a book_id would be considered a primary key as well, I opted not to include this as one, since I’m using the same id values to identify each book within its book category (ex. Romance has a book name with an id 1, Fiction has a book name with an id of 1… etc.).
 
@@ -81,7 +81,7 @@ I’ve created my bookstore database using MySQL, and I’m accessing it using J
 
   Although it doesn’t show this explicitly in the diagram itself, lines in the cardinality should show a many to many mapping for both, **has** and **can_purchase** relationships between the tables account and check_out, as well as check_out and item_record. Many user accounts can have many books to checkout, while many checkout carts from users can purchase many books from an item_record table. Both have non-identifying relationships, in their relations, because the foreign keys, username and book_title, can occur more than once (the same user can purchase multiple books, including duplicate ones).
 
-###SQL Statements:
+####SQL Statements:
 
 Below is a list of all of the queries that are used in my program and an overview of what they do (the text in bold are the method names where they are located in). There is also an sql script file, “Sample SQL Queries”, in the folder with sample data to be tested if desired. The process of executing these queries in my program are explained in the next section.  
 
@@ -156,7 +156,7 @@ Below is a list of all of the queries that are used in my program and an overvie
 ![SQl q14](http://s9.postimg.org/azvfz2db3/sql_q14.png)
 
 
-###Accessing the Database
+####Accessing the Database
 
 I’ve created SQL queries, in addition to other operations (INSERT, DELETE, and UPDATE) that are used within the parts of my program that verifies a user’s credentials, updates a user’s account balance, searches for books in the bookstore catalogue, and manipulates data within a user’s checkout cart. In my Menus class, I have a variable, SQLstatement, where I set each SQL statement that will be executed. When the database is to be accessed, it will usually follows these steps: (1) set the SQL statement being performed, or (2) access the database and perform the action in the SQL statement. The following code snippet, from the method handleLogin, shows how this works:
 
@@ -179,7 +179,7 @@ In the DB class, the method handleQueries, checks for the values of isItem_Recor
 
 The above mentioned subsections explained the features that I felt needed the most elaboration. For the rest of my design implementation please refer to the comments within my code.
 
-#Potential Bugs
+###Potential Bugs
 
 While this application works, there are some bugs that could occur depending on the user's input. Below are some of the bugs I have identified:
 
