@@ -23,7 +23,7 @@ Below is a short description of what the program does when it is run:
 
 In the following section, I will elaborate more on these points.
 
-#Selecting and Implementing Design Concepts
+###Selecting and Implementing Design Concepts
 
 ####Project Structure
 
