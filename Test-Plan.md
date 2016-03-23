@@ -83,8 +83,25 @@ To perform these tests requires knowledge of the Java programming language, SQL 
 
 ###Test Cases
 
-Coming Soon.
+Tests to be performed first:
 
+1) Search for user's login
+
+-
+
+Test Case(s) | Steps | Expected Results | Status (Pass/Fail)
+--------------|-------|------------------|-------
+**Test Case** | **1.0 Connect to the Database** |
+1) | Check that MySQL database connection has been established | |
+2) | Check that Database Admin can access the database | |
+**Test Case** | **1.1 Logging in an Existing User** |
+1) | Enter in a username and password. |   An existing user's username and password is validated in the database |
+**Test Case** | **1.2 Registering as a New User** |
+2) | Enter in a username and password. | A new user's username and password should be added to the database |  
+**Test Case** | **1.3 Adding an account balance** |
+3) | Enter in a account balance. | An account balance should be added to the database |
+**Test Case** | **1.4 Emptying out a checkout cart** |
+4) | Enter in the command 'c' to delete all books from a user's checkout cart | The checkout cart for this user should be deleted. | 
 
 ###Demo
 
