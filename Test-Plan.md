@@ -14,7 +14,7 @@ This document is a test plan for the Bookstore-Website-Simulator. The tests I wi
 
 - A user must have the ability to search and retrieve a book result from within the database.
 
-- A user must have the ability to checkout searched books contained on a database.
+- A user must have the ability to checkout searched books contained within the database.
 
 
 **Functional Requirements**
@@ -95,7 +95,7 @@ Test Case(s) | Steps | Expected Results | Status (Pass/Fail)
 **Test Case** | **1.3 Adding an account balance** |
  | Enter in a account balance. | An account balance should be added to the database |
 **Test Case** | **1.4 Emptying out a checkout cart** |
- | Enter in the command 'c' to delete all books from a user's checkout cart | The checkout cart for this user should be deleted. | 
+ | Enter in the command 'c' to delete all books from a user's checkout cart | The checkout cart for this user should be deleted. |
 
 ###Demo
 
