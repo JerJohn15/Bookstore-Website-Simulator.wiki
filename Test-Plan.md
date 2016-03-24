@@ -32,15 +32,7 @@ user wanting to login.
 
 - The application should go back to either the main menu, checkout menu, or a previous menu specified by the command prompts in the interface.
 
-Right now, I only want to focus on tests for manipulating the database using the CRUD concept (Create, Read, Update, and Delete). The test cases will follow this outline:
-
-- Search for an existing username
-
-- Add a new user to the System
-
-- Update a user's account balance
-
-- Delete all user's books from their checkout cart
+Right now, I only want to focus on tests for logging in an existing user and registering a new one in the database.
 
 These will be explained in more detail, in the coming sections.
 
@@ -67,9 +59,9 @@ Both **User** and **Functional** tests follow this criteria:
 
 These tests will be performed within a single file, *BookstoreTests.java*, containing three classes: *BookstoreTests*, *UserTests*, and *FunctionalTests*. The latter two classes are nested classes, also known as inner classes, within the BookstoreTests class. Within these nested classes will be the methods used to handle the unit tests for both category of tests.
 
-Most of the front-end of this application involves the user interacting with the application by way of user-inputted  commands. Just about all of the methods I have created for handling these commands are either **void**, or do not accept parameters inside them, which makes performing tests inside them difficult. Because I do not want to alter the original code, in order to create tests on this application, I will have to reproduce certain methods.
+Most of the front-end of this application involves the user interacting with the application by way of user-inputted  commands. Just about all of the methods I have created for handling these commands are  **void**, which makes performing tests inside them difficult. Because I do not want to alter the original code, in order to create tests on this application, I will have to reproduce certain methods.
 
-The idea is to reproduce the methods, with parameters and return values, so that the data passed in can be used for the database (ex. adding a username),  and the returned data can be used for assertions. The methods that will be reproduced are: *handleLogin*, *handleRegistration*, *changePayment*, and *handleCheckout* from the **Menus** class. Also, I will be using the *DB*, *DataSource*, and *cashRegister* classes to assist in the back-end process of accessing the database and calculating any monetary values.  
+The idea is to reproduce the methods, with return values, so that the retrieved data can be used for assertions. The methods that will be reproduced are: *handleLogin* and *handleRegistration* from the **Menus** class. Also, I will be using the *DB* class to assist in the back-end process of accessing the database.  
 
 
 
@@ -92,11 +84,10 @@ Test Case(s) | Steps | Expected Results | Status (Pass/Fail)
  | Enter in a username and password. |   An existing user's username and password is validated in the database |
 **Test Case** | **1.2 Registering as a New User** |
  | Enter in a username and password. | A new user's username and password should be added to the database |  
-**Test Case** | **1.3 Adding an account balance** |
- | Enter in a account balance. | An account balance should be added to the database |
-**Test Case** | **1.4 Emptying out a checkout cart** |
- | Enter in the command 'c' to delete all books from a user's checkout cart | The checkout cart for this user should be deleted. |
+
 
 ###Demo
 
-Coming Soon.
+The follow is a demo showing passing tests for Test Cases 1.1 and 1.2. These were run in the Eclipse IDE.
+
+![Junit-Passing-Tests](http://s30.postimg.org/nl676z3s1/junit_tests.png)
