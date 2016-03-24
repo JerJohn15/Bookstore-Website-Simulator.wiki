@@ -81,9 +81,9 @@ Test Case(s) | Steps | Expected Results | Status (Pass/Fail)
 1) | Check that MySQL database connection has been established | |
 2) | Check that Database Admin can access the database | |
 **Test Case** | **1.1 Logging in an Existing User** |
- | Enter in a username and password. |   An existing user's username and password is validated in the database |
+ | Enter in a username and password. |   An existing user's username and password is validated in the database | **Pass**
 **Test Case** | **1.2 Registering as a New User** |
- | Enter in a username and password. | A new user's username and password should be added to the database |  
+ | Enter in a username and password. | A new user's username and password should be added to the database |  **Pass**
 
 
 ###Demo
