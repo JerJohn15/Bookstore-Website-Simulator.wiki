@@ -88,6 +88,6 @@ Test Case(s) | Steps | Expected Results | Status (Pass/Fail)
 
 ###Demo
 
-The follow is a demo showing passing tests for Test Cases 1.1 and 1.2. These were run in the Eclipse IDE.
+The follow is a screenshot showing passing tests for Test Cases 1.1 and 1.2. These were run in the Eclipse IDE.
 
 ![Junit-Passing-Tests](http://s30.postimg.org/nl676z3s1/junit_tests.png)
