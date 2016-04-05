@@ -197,8 +197,7 @@ prompted to delete just a single  book from their cart.
 
 **Deleting Purchased Records from the Checkout Cart**
 
-- After making a purchase, all of the items from within a user's checkout cart
- does not delete from the database.
+- After making a purchase, all of the user's purchased items are not deleted from their checkout cart.
 
  **Note:** The user will have to manually delete the records by entering
-"c" from the checkout menu.
+"c" from the checkout menu (this clears out all data from a user's checkout).
