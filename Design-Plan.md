@@ -116,7 +116,7 @@ Below is a list of all of the queries that are used in my program and an overvie
 ![SQL q6](http://s2.postimg.org/gu76mfa2h/sql6.png)
 
 
-7)	Shows all categories in item_record, if searching by book category -**handleSearchFilter**
+7)	Only searches for distinct book category, if searching by book category -**handleSearchFilter**
 
 ![SQL q7](http://s27.postimg.org/ys2vgzu77/sql_q7.png)
 
