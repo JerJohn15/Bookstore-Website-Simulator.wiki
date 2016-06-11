@@ -49,7 +49,7 @@ Home_Menu.txt//contains the menu for the homepage with its options
 
 I have two menus: Home_Menu and Check_Out as text files that, when loaded, will show the user the different options they will be presented throughout the program. Home_Menu, is the main menu that will show the user options they can select to search for an item, change a user’s balance in their account, view their account balance, go to the checkout menu, or end the program, and Check_Out is the sub-menu of the main menu that lists options the user can call to access features within the checkout cart.  Below is a screen shot of the txt files:
 
-![Home Menu](http://s29.postimg.org/3r455d9nb/home_menu.png)
+![Home Menu](http://postimg.org/image/plrtno3q3/)
 
 `Screenshot of home menu`
 
