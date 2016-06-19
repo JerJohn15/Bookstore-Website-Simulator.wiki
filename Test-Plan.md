@@ -83,7 +83,7 @@ Test Case(s) | Steps | Expected Results | Status (Pass/Fail)
 **Test Case** | **1.1 Logging in an Existing User** |
  | Enter in a username and password. |   An existing user's username and password is validated in the database | **Pass**
 **Test Case** | **1.2 Registering as a New User** |
- | Enter in a username and password. | A new user's username and password should be added to the database |  **Pass**
+ | Enter in a username and password. | A new user's username and password is added to the database |  **Pass**
 
 
 ###Demo
