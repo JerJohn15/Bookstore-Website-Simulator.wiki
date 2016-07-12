@@ -42,7 +42,7 @@ These will be explained in more detail, in the coming sections.
 
 ###General
 
-The tests, which I plan on creating, can be broken down into two categories: **User** and **Functional** tests. The User tests, are those which can be performed by way of user input (ex. Typing in a username and password, account balance, or any other command as specified by the program ), while the Functional tests, consists of tests which are done behind-the-scenes (validating a user's credentials, calculating a total price for purchasing books, ... , etc.). You can think of these tests as front-end and back-end tests.
+My tests can be broken down into two categories: **User** and **Functional** tests. The User tests, are those which can be performed by way of user input (ex. Typing in a username and password, account balance, or any other command as specified by the program ), while the Functional tests, consists of tests which are done behind-the-scenes (validating a user's credentials, calculating a total price for purchasing books, ... , etc.). You can think of these tests as front-end and back-end tests.
 
 
 ###Tactics
