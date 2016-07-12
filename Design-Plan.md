@@ -1,9 +1,9 @@
 #Bookstore Simulator Wiki
 
-This wiki explains, in detail, how I designed this project. 
+This wiki explains, in detail, how I designed the Bookstore Simulator project. 
 
 ###Plan of Action
- The idea is to have the user login and after a successful login have a menu appear on the console, where the user can enter in commands to access features desirable to them. The following sections describes how this would work in more detail.
+ The idea is to create an application that behaves like a e commerce website have the user login and after a successful login, have a menu appear on the console where the user can enter in commands to access features desirable to them. The following sections describes how this would work in more detail.
 
 ###Identifying Customer Needs
  Customers want a service that is convenient to them, so there needs to be a feature for searching a product and getting a result as well as an option for checking out an item. Since there exists a feature for checking out a user’s potentially purchased items, there should be a login and registration feature, as well as a database to store all accounts created on the site. Finally, menus need to be presented to the user so they can easily read options they might want to access, and interact with those options in the interface.
@@ -47,7 +47,7 @@ Home_Menu.txt//contains the menu for the homepage with its options
 ```
 ####Menus
 
-I have two menus: Home_Menu and Check_Out as text files that, when loaded, will show the user the different options they will be presented throughout the program. Home_Menu, is the main menu that will show the user options they can select to search for an item, change a user’s balance in their account, view their account balance, go to the checkout menu, or end the program, and Check_Out is the sub-menu of the main menu that lists options the user can call to access features within the checkout cart.  Below is a screen shot of the txt files:
+I have two menus: Home_Menu and Check_Out as text files that, when loaded, will show the user the different options they have to navigate the application. Home_Menu, is the main menu that will show the user options they can select to search for an item, change a user’s balance in their account, view their account balance, go to the checkout menu, or end the program, and Check_Out, is the sub-menu of the main menu that lists options the user can call to access features within the checkout cart.  Below is a screen shot of each menu:
 
 ![Home Menu](http://s33.postimg.org/rdksikn33/main_menu.png)
 
@@ -57,7 +57,7 @@ I have two menus: Home_Menu and Check_Out as text files that, when loaded, will 
 
 `Screenshot of checkout menu`
 
-The files are loaded in the readMenu method in the Menus class. After a user has logged in, the home_menu is loaded in the *homeMenu* method. Each time a user accesses the home or check out menus, the following steps occur: (1) set the variable filename to the location of the menu files, (2) read menu from text file in readMenu, and (3) prompt the user to choose a selection from the menu from method, promptSelection. The following figure shows a sample code snippet from the homeMenu method using these steps:
+The files are loaded in the readMenu method in the Menu class. After a user has logged in, the home_menu is loaded in the *homeMenu* method. Each time a user accesses the home or check out menus, the following steps occur: (1) set the variable filename to the location of the menu files, (2) read menu from text file in readMenu, and (3) prompt the user to choose a selection from the menu from method, promptSelection. The following figure shows a sample code snippet from the homeMenu method using these steps:
 
 ![Home Menu Snippet](http://s8.postimg.org/7lppj8hud/home_menu_code_snipett.png)
 
